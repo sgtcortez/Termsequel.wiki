@@ -9,4 +9,4 @@ You will need to download the CMake for yourself. You can use a package manager 
 For information, [check this page](https://cmake.org/download/)
 
 # Compiling Termsequel
-You will need a **C++ compiler** first!
+You will need a **C++ compiler** first! For information about which [compiler](https://github.com/sgtcortez/Termsequel/wiki/Compilers) to use, take a look.
