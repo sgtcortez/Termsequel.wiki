@@ -13,11 +13,26 @@ You will need a **C++ compiler** first! For information about which [compiler](h
 By default, **CMake** will get your default compiler(in case, you have gcc and clang, CMake will use the default).     
 If you want to override the **compiler**, you can specify the compiler at build time.   
 
+**Example:** Running CMake    
+```shell
+$ mkdir build
+$ cmake -B ./build 
+$ cmake --build ./build
+```
+or
+**Example:** Another way
+```shell
+$ mkdir build
+$ cd build
+$ cmake ../
+$ cmake --build .
+```
+
 **Example** Overriding the default compiler    
 ```shell
 $ cd Termsequel
 $ mkdir build 
-$ cd build
+$ cd build  
 $ cmake -DCMAKE_CXX_COMPILER=clang++ ../
 ```
 
