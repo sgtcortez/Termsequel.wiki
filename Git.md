@@ -8,7 +8,7 @@
 - ## Semantic Commits
 
   When you want to push some commits to our remote repository, you will need to follow some guidelines here .... 
-  For example, if you are adding a new user(the final user) feature, the commit *shall* begin with the prefix: `feat: Description #issueId` 
+  For example, if you are adding a new user(the final user) feature, the commit *shall* begin with the prefix: `feat: Brief Description #issueId` 
   Basically, we have a regex that validates the commit(pre-push hook).    
   The regex is: `^((feat|fix): .*#[0-9]+\n\n.+)|^((chore|test|refactor): .+)`
  
