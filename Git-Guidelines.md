@@ -16,5 +16,6 @@
 
 - ## Branches
 
-  The branches must be deleted as soon as they reach the default branch(staging). If the branch contains commits of a new user feature, the same branch **shall** not have commits from other things that do not relate to this *new feature*.   
+  The branches must be deleted as soon as they reach the default branch(main).   
+  There are some rules that should be followed, if the branch contains commits of a new user feature, the same branch **shall** not have commits from other things that do not relate to this *new feature*.   
   The commits must follow a well described history. 
